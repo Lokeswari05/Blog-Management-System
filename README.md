@@ -100,42 +100,22 @@ cd Blog
 
 ### 3. Backend Setup
 
-Open a terminal:
-
-cd server
-
-Install dependencies:
-
-npm install
-
-Create a .env file using .env.example.
-
-Configure your MySQL credentials in the .env file.
-
-Start the backend:
-
-npm start
+1. Open a terminal: cd server
+2. Install dependencies: npm install
+3. Create a .env file using .env.example.
+4. Configure your MySQL credentials in the .env file.
+5. Start the backend: npm start
 
 Backend runs at:
-
 http://localhost:5000
 
 ### 4. Frontend Setup
 
-Open another terminal:
-
-cd client
-
-Install dependencies:
-
-npm install
-
-Start the React application:
-
-npm run dev
+1. Open another terminal: cd client
+2. Install dependencies: npm install
+3. Start the React application: npm run dev
 
 Frontend runs at:
-
 http://localhost:5173
 
 ## API Endpoints
